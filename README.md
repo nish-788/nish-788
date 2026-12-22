@@ -2,7 +2,7 @@
 
 ## 💫 About Me
 
-- 👋 I'm **Ashwani Pandita** — studying at Jadavpur University, India
+- 👋 I'm **Ashwani Pandita** — Associate at PwC, Jadavpur University alumnus
 - 🛠️ Learning DevOps and web development — Terraform, Azure, Docker, React, Node.js
 - 🌱 Currently building: an incremental Azure + Terraform project, one module at a time
 - 🤝 Looking to collaborate on DevOps-based and React-based projects
